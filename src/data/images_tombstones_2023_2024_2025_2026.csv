@@ -423,6 +423,10 @@ faces;Развёртки;faces;42;2023_05_12_Staraya_Masra_1_front_dem_id42.jpg;
 faces;Развёртки;faces;42;2023_05_12_Staraya_Masra_1_front_ortho_id42.jpg;Вид спереди (ортофотоплан);1
 faces;Развёртки;faces;43;2023_05_12_Staraya_Masra_2_front_dem_id43.jpg;Вид спереди (карта высот);2
 faces;Развёртки;faces;43;2023_05_12_Staraya_Masra_2_front_ortho_id43.jpg;Вид спереди (ортофотоплан);1
+faces;Развёртки;faces;43;2023_05_12_Staraya_Masra_2_left_ortho.jpg;Вид слева (ортофотоплан);3
+faces;Развёртки;faces;43;2023_05_12_Staraya_Masra_2_left_dem.jpg;Вид слева (карта высот);4
+faces;Развёртки;faces;43;2023_05_12_Staraya_Masra_2_right_ortho.jpg;Вид справа (ортофотоплан);5
+faces;Развёртки;faces;43;2023_05_12_Staraya_Masra_2_right_dem.jpg;Вид справа (карта высот);6
 faces;Развёртки;faces;44;2023_05_12_Nalasa_1_back_dem_id44.jpg;Вид сзади (карта высот);4
 faces;Развёртки;faces;44;2023_05_12_Nalasa_1_back_ortho_id44.jpg;Вид сзади (ортофотоплан);3
 faces;Развёртки;faces;44;2023_05_12_Nalasa_1_front_dem_id44.jpg;Вид спереди (карта высот);2
