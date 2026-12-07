@@ -14,7 +14,7 @@
       <div class="my-menu-items"
            @click="$router.push({name: 'PgPublications'})"
       >
-        Публикации
+        Публикации и источники
       </div>
       <div class="my-menu-items"
            @click="$router.push({name: 'PgAbout'})"
