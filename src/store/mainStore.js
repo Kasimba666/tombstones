@@ -1,8 +1,10 @@
 import Vuex from 'vuex';
 // import createPersistedState from 'vuex-persistedstate';
 // import fromFileJSON from "@/data/Epigraphy_2023_3857.json";
-import fromFileJSON from "@/data/Tatarstones_all_3857_2023_2024_2025_2026_3857_2.json";
-import imagePaths from "@/data/images_tombstones_2023_2024_2025_2026.csv";
+//import fromFileJSON from "@/data/Tatarstones_all_3857_2023_2024_2025_2026_3857_2.json";
+import fromFileJSON from "@/data/Tatarstones_all_3857_2023_2024_2025_2026_3857_3.json";
+//import imagePaths from "@/data/images_tombstones_2023_2024_2025_2026.csv";
+import imagePaths from "@/data/images_tombstones_2023_2024_2025_2026_1.csv";
 import publicationsRaw from "@/data/publications.csv?raw";
 // import imagePaths from "@/data/images_tombstones_2023.csv";
 // import fromFileBorder from "@/data/border_pgm_3857.json";
